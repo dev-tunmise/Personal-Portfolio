@@ -2,630 +2,166 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oluwatunmise Awomoyi - Web Developer & Designer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tunmise Awomoyi – Software Developer</title>
+    <meta name="description" content="Tunmise Awomoyi is a software developer, Software Engineering student at Caleb University and founder of Websetly. He builds websites, applications and digital products.">
+    <meta name="theme-color" content="#000000">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tunmise Awomoyi – Software Developer">
+    <meta property="og:description" content="Tunmise Awomoyi is a software developer, Software Engineering student at Caleb University and founder of Websetly. He builds websites, applications and digital products.">
+    <meta property="og:image" content="https://dev-tunmise.vercel.app/Images/man-1.jpg">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.min.css?v=3">
-    <link rel="stylesheet" href="custom.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="bg-deep-blue text-white font-sans">
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full z-50 bg-deep-blue/90 backdrop-blur-md border-b border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center py-4">
-                <div class="text-xl font-bold text-gradient">
-                    Tunmise
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="index.html" class="text-orange hover:text-white transition duration-300">Home</a>
-                    <a href="about.html" class="text-white hover:text-orange transition duration-300">About</a>
-                    <a href="portfolio.html" class="text-white hover:text-orange transition duration-300">Portfolio</a>
-                    <a href="contact.html" class="text-white hover:text-orange transition duration-300">Contact</a>
-                </div>
-                <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="text-white hover:text-orange">
-                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/>
-                        </svg>
-                    </button>
-                </div>
+<body data-page="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="nav">
+            <a class="brand" href="index.html" aria-label="Tunmise, home">Tunmise</a>
+            <nav class="nav-links" id="nav-links" aria-label="Main">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a class="only-mobile" href="https://github.com/dev-tunmise" target="_blank" rel="noopener">GitHub</a>
+                <a class="only-mobile" href="https://x.com/devtunmise" target="_blank" rel="noopener">X</a>
+            </nav>
+            <div class="nav-icons">
+                <a class="icon-btn hide-mobile" href="https://github.com/dev-tunmise" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+                <a class="icon-btn hide-mobile" href="https://x.com/devtunmise" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+                <a class="icon-btn" href="Tunmise-Awomoyi-CV.pdf" download aria-label="Download CV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></a>
+                <button class="icon-btn nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
             </div>
         </div>
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-deep-blue/95 border-t border-gray-800">
-            <div class="px-4 py-2 space-y-2">
-                <a href="index.html" class="block py-2 text-orange">Home</a>
-                <a href="about.html" class="block py-2 text-white hover:text-orange transition duration-300">About</a>
-                <a href="portfolio.html" class="block py-2 text-white hover:text-orange transition duration-300">Portfolio</a>
-                <a href="contact.html" class="block py-2 text-white hover:text-orange transition duration-300">Contact</a>
-            </div>
-        </div>
-    </nav>
+    </header>
+    <main id="main">
 
-    <!-- Hero Section -->
-    <section class="hero-gradient min-h-screen flex items-center justify-center relative overflow-hidden">
-        <!-- Animated Background Elements -->
-        <div class="absolute inset-0 opacity-20">
-            <!-- Original floating elements -->
-            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-orange/10 rounded-full blur-3xl animate-float"></div>
-            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange/5 rounded-full blur-3xl animate-float" style="animation-delay: -2s;"></div>
-            
-            <!-- Additional geometric shapes -->
-            <div class="absolute top-20 right-20 w-32 h-32 bg-white/5 rounded-xl animate-float-slow" style="animation-delay: -1s;"></div>
-            <div class="absolute bottom-32 left-16 w-24 h-24 bg-orange/8 rounded-full animate-bounce-slow" style="animation-delay: -3s;"></div>
-            <div class="absolute top-1/3 right-1/3 w-16 h-16 bg-white/10 transform rotate-45 animate-spin-slow"></div>
-            
-            <!-- Floating particles -->
-            <div class="absolute top-40 left-1/2 w-4 h-4 bg-orange/30 rounded-full animate-drift" style="animation-delay: -4s;"></div>
-            <div class="absolute bottom-40 right-1/3 w-3 h-3 bg-white/40 rounded-full animate-drift" style="animation-delay: -6s; animation-duration: 15s;"></div>
-            <div class="absolute top-1/2 left-20 w-5 h-5 bg-orange/25 rounded-full animate-drift" style="animation-delay: -8s; animation-duration: 10s;"></div>
-            
-            <!-- Pulsing elements -->
-            <div class="absolute top-64 right-1/4 w-40 h-40 bg-white/3 rounded-full animate-pulse-slow" style="animation-delay: -2s;"></div>
-            <div class="absolute bottom-64 left-1/3 w-28 h-28 bg-orange/6 rounded-full animate-pulse-slow" style="animation-delay: -5s;"></div>
-            
-            <!-- More geometric shapes -->
-            <div class="absolute top-1/2 right-16 w-20 h-20 border border-white/10 rounded-full animate-float" style="animation-delay: -7s;"></div>
-            <div class="absolute bottom-48 left-1/2 w-12 h-24 bg-orange/8 rounded-lg animate-float-slow" style="animation-delay: -9s;"></div>
-            <div class="absolute top-32 left-1/3 w-6 h-6 bg-white/20 transform rotate-45 animate-bounce-slow" style="animation-delay: -10s;"></div>
-            
-            <!-- Drifting lines/shapes -->
-            <div class="absolute top-1/4 right-32 w-1 h-16 bg-gradient-to-b from-orange/30 to-transparent animate-drift" style="animation-delay: -11s; animation-duration: 18s;"></div>
-            <div class="absolute bottom-1/3 left-24 w-1 h-12 bg-gradient-to-t from-white/30 to-transparent animate-drift" style="animation-delay: -13s; animation-duration: 14s;"></div>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-            <div class="animate-fade-in-up">
-                <h1 class="text-5xl md:text-7xl font-bold mb-4">
-                    Hi, I'm <span class="text-gradient">Oluwatunmise Awomoyi</span>
-                </h1>
-                <p class="text-xl md:text-2xl text-light-gray mb-6">
-                    Web Developer & Designer · Founder of <a class="text-white hover:text-orange underline decoration-2 underline-offset-2 transition-colors duration-200" href="https://websetly.com" target="_blank" rel="noopener noreferrer">Websetly</a>
-                </p>
-                <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
-                    I build fast, modern, SEO-optimized websites that increase your online visibility and help more people discover your business.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="portfolio.html" class="bg-orange hover:bg-orange/80 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105 shadow-lg inline-flex items-center justify-center">
-                        View My Work
-                    </a>
-                    <a href="contact.html" class="glass text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition duration-300 inline-flex items-center justify-center">
-                        Contact Me
-                    </a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- About Section -->
-    <section class="py-20 bg-deep-blue/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
-                <!-- Content -->
-                <div class="w-full md:w-1/2 order-last md:order-first">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-6">
-                        About <span class="text-gradient">Me</span>
-                    </h2>
-                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
-                        I’m Tunmise, a web developer who helps businesses turn ideas into fast, modern, and user-friendly websites. I focus on building sites that don’t just look good, but also work smoothly across devices and deliver real results for brands. With a mix of design sense and technical skills, I make sure every project is clean, reliable, and built to help your business grow online. </p>
-                    
-                    
-                    
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="contact.html" class="bg-orange hover:bg-orange/80 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105 shadow-lg inline-flex items-center justify-center">
-                            Learn More About Me
-                        </a>
-                    </div>
-                </div>
+        <section class="hero">
+            <div class="wrap">
+                <!-- Replace Images/man-1.jpg with your photo (keep the filename). -->
+                <img class="avatar" src="Images/man-1.jpg" alt="Portrait of Tunmise Awomoyi" width="96" height="96">
                 
-                <!-- Image -->
-                <div class="w-full md:w-1/2 flex justify-center order-first md:order-last">
-                    <img class="rounded-lg shadow-lg w-full max-w-md md:max-w-none object-cover" src="Images/man-1.jpg" alt="">
+                <h1 class="display">Tunmise Awomoyi</h1>
+                <p class="hero-lead">Software developer building websites, applications and digital products.</p>
+                <p class="hero-sub">Software Engineering student at Caleb University · Founder of <strong>Websetly</strong></p>
+                <div class="hero-actions">
+                    <a class="btn" href="Tunmise-Awomoyi-CV.pdf" download>Download CV <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn--ghost" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    
-
-    <!-- My Services Section -->
-    <section class="py-20 bg-deep-blue/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    My <span class="text-gradient">Services</span>
-                </h2>
-                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                    Everything you need to get your business online and growing
-                </p>
-            </div>
-            
-            <div class="flex flex-col gap-8">
-                <!-- First row -->
-                <div class="grid md:grid-cols-3 gap-8">
-                    <div class="text-center group glass p-8 rounded-xl hover:bg-white/5 transition duration-300">
-                    <div class="bg-orange/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange/20 transition duration-300">
-                        <svg class="w-8 h-8 text-orange" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-4">Web Design & Development</h3>
-                    <p class="text-gray-300 mb-6">Creating modern, fast, and mobile-friendly websites that represent your business.</p>
-                    <ul class="text-gray-400 text-sm space-y-2">
-                        <li>✓ Modern design approach</li>
-                        <li>✓ Fast loading speeds</li>
-                        <li>✓ Mobile-friendly layouts</li>
-                    </ul>
+        <section id="about">
+            <div class="wrap about">
+                <div class="about-photo reveal reveal-left">
+                    <img src="Images/man-1.jpg" alt="Tunmise Awomoyi" width="800" height="1000" loading="lazy">
                 </div>
-                
-                <div class="text-center group glass p-8 rounded-xl hover:bg-white/5 transition duration-300">
-                    <div class="bg-orange/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange/20 transition duration-300">
-                        <svg class="w-8 h-8 text-orange" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-4">Website Redesign</h3>
-                    <p class="text-gray-300 mb-6">Upgrading old or broken sites into clean, updated designs that load faster and convert better.</p>
-                    <ul class="text-gray-400 text-sm space-y-2">
-                        <li>✓ Updated modern look</li>
-                        <li>✓ Better performance</li>
-                        <li>✓ Higher conversions</li>
-                    </ul>
-                </div>
-                
-                <div class="text-center group glass p-8 rounded-xl hover:bg-white/5 transition duration-300">
-                    <div class="bg-orange/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange/20 transition duration-300">
-                        <svg class="w-8 h-8 text-orange" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-4">SEO (Search Engine Optimization)</h3>
-                    <p class="text-gray-300 mb-6">Making your website show up on Google so customers can actually find your business.</p>
-                    <ul class="text-gray-400 text-sm space-y-2">
-                        <li>✓ Google visibility</li>
-                        <li>✓ More online traffic</li>
-                        <li>✓ Better search rankings</li>
-                    </ul>
-                </div>
-                </div>
-
-                <!-- Second row -->
-                <div class="grid md:grid-cols-2 gap-8 max-w-[66%] mx-auto">
-                    <!-- Online Presence Card -->
-                    <div class="text-center group glass p-8 rounded-xl hover:bg-white/5 transition duration-300">
-                        <div class="bg-orange/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange/20 transition duration-300">
-                            <svg class="w-8 h-8 text-orange" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3s-4.5 4.03-4.5 9 2.015 9 4.5 9z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-4">Online Presence & Visibility</h3>
-                    <p class="text-gray-300 mb-6">Setting up your business across platforms (Google Business Profile, social links, etc.) so people see you everywhere.</p>
-                    <ul class="text-gray-400 text-sm space-y-2">
-                        <li>✓ Google Business setup</li>
-                        <li>✓ Social media presence</li>
-                        <li>✓ Directory listings</li>
-                    </ul>
-                </div>
-
-                    <!-- Website Maintenance -->
-                    <div class="text-center group glass p-8 rounded-xl hover:bg-white/5 transition duration-300">
-                        <div class="bg-orange/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange/20 transition duration-300">
-                            <svg class="w-8 h-8 text-orange" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z" />
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-semibold mb-4">Website Maintenance</h3>
-                        <p class="text-gray-300 mb-6">Keep your website safe, fast, and always online. Regular updates and security checks protect your site from hackers, errors, and downtime.</p>
-                        <ul class="text-gray-400 text-sm space-y-2">
-                            <li>✓ Security updates</li>
-                            <li>✓ Performance monitoring</li>
-                            <li>✓ Backup & protection</li>
-                        </ul>
+                <div class="reveal reveal-right">
+                    <h2 class="h2">A bit about me</h2>
+                    <div class="about-body">
+                        <p>I’m <strong>Oluwatunmise Awomoyi</strong>, but I go by Tunmise. I’m studying Software Engineering at Caleb University.</p>
+                        <p>I started learning web development in 2023. Since then I’ve built websites, explored different parts of software development and kept working on new projects.</p>
+                        <p>I care about building software that’s actually useful. Next on my list: web apps, mobile apps and fintech products.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    
-
-    <!-- Skills Section -->
-    <section class="py-20 bg-deep-blue/20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    What I Use to Build <span class="text-gradient">Your Website</span>
-                </h2>
-                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                    The tools and technologies that power modern, fast websites
-                </p>
+        <section id="build">
+            <div class="wrap">
+                <div class="section-head reveal"><h2 class="h2">What I build</h2></div>
+                <ul class="feature-grid">
+                    <li class="feature reveal"><span class="num">01</span><h3>Websites</h3><p>Business sites, landing pages and online stores, built with code.</p></li>
+                    <li class="feature reveal" data-delay="1"><span class="num">02</span><h3>Web applications</h3><p>Interactive products with a frontend, a backend and a database behind them.</p></li>
+                    <li class="feature reveal"><span class="num">03</span><h3>Mobile applications</h3><p>Where I’m heading next.</p></li>
+                    <li class="feature reveal" data-delay="1"><span class="num">04</span><h3>Software products</h3><p>Tools that solve a real problem, including fintech.</p></li>
+                </ul>
             </div>
+        </section>
 
-            <div class="flex flex-col gap-8">
-                <!-- First row -->
-                <div class="grid md:grid-cols-3 gap-8">
-                    <!-- HTML -->
-                    <div class="glass p-8 rounded-xl text-center group hover:bg-white/10 transition duration-300">
-                    <div class="bg-orange/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange/30 transition duration-300">
-                        <svg class="w-12 h-12 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
-                        </svg>
-                    </div>
-                        <h3 class="text-2xl font-bold mb-4">HTML5</h3>
-                        <p class="text-gray-300 mb-6">Semantic markup, accessibility standards, and modern HTML practices for clean, structured websites.</p>
-                        <div class="bg-gray-700 rounded-full h-2 mb-3">
-                            <div class="bg-gradient-to-r from-orange to-orange/80 rounded-full h-2" style="width: 95%"></div>
-                        </div>
-                        <span class="text-orange font-bold">Master Level</span>
-                    </div>
-
-                    <!-- CSS & Tailwind -->
-                    <div class="glass p-8 rounded-xl text-center group hover:bg-white/10 transition duration-300">
-                        <div class="bg-orange/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange/30 transition duration-300">
-                            <svg class="w-12 h-12 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">CSS & Tailwind</h3>
-                        <p class="text-gray-300 mb-6">Advanced styling with CSS3, Flexbox, Grid, animations, and utility-first Tailwind CSS framework.</p>
-                        <div class="bg-gray-700 rounded-full h-2 mb-3">
-                            <div class="bg-gradient-to-r from-orange to-orange/80 rounded-full h-2" style="width: 90%"></div>
-                        </div>
-                        <span class="text-orange font-bold">Expert Level</span>
-                    </div>
-
-                    <!-- JavaScript -->
-                    <div class="glass p-8 rounded-xl text-center group hover:bg-white/10 transition duration-300">
-                        <div class="bg-orange/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange/30 transition duration-300">
-                            <svg class="w-12 h-12 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">JavaScript</h3>
-                        <p class="text-gray-300 mb-6">Modern JavaScript ES6+, DOM manipulation, event handling, and interactive web functionality.</p>
-                        <div class="bg-gray-700 rounded-full h-2 mb-3">
-                            <div class="bg-gradient-to-r from-orange to-orange/80 rounded-full h-2" style="width: 85%"></div>
-                        </div>
-                        <span class="text-orange font-bold">Advanced Level</span>
-                    </div>
-                </div>
-                <!-- Second row -->
-                <div class="grid md:grid-cols-2 gap-8 max-w-[66%] mx-auto">
-                    <!-- WordPress -->
-                    <div class="glass p-8 rounded-xl text-center group hover:bg-white/10 transition duration-300">
-                    <div class="bg-orange/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange/30 transition duration-300">
-                            <svg class="w-12 h-12 fill-current text-orange" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.50.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/>
-                            </svg>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">WordPress</h3>
-                        <p class="text-gray-300 mb-6">Custom theme development, plugin integration, content management, and e-commerce solutions.</p>
-                        <div class="bg-gray-700 rounded-full h-2 mb-3">
-                            <div class="bg-gradient-to-r from-orange to-orange/80 rounded-full h-2" style="width: 80%"></div>
-                        </div>
-                        <span class="text-orange font-bold">Elite Level</span>
-                    </div>
-
-                    <!-- Shopify -->
-                    <div class="glass p-8 rounded-xl text-center group hover:bg-white/10 transition duration-300">
-                        <div class="bg-orange/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-orange/30 transition duration-300">
-                            <svg class="w-12 h-12 fill-current text-orange" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Shopify</title><path d="M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"/></svg>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">Shopify</h3>
-                        <p class="text-gray-300 mb-6">Custom theme development, e-commerce solutions, and seamless online store management.</p>
-                        <div class="bg-gray-700 rounded-full h-2 mb-3">
-                            <div class="bg-gradient-to-r from-orange to-orange/80 rounded-full h-2" style="width: 85%"></div>
-                        </div>
-                        <span class="text-orange font-bold">Pro Level</span>
+        <section id="stack">
+            <div class="wrap">
+                <div class="section-head reveal"><h2 class="h2">Technologies I’ve worked with</h2></div>
+                <div class="marquee reveal" role="group" aria-label="Technologies I have worked with"><div class="marquee-track"><ul class="marquee-set"><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M19 12 L81 12 L75 78 L50 88 L25 78 Z"/><path pathLength="1" d="M64 30 L37 30 L39 47 L60 47 L58 65 L50 68 L42 65"/></svg>HTML</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M19 12 L81 12 L75 78 L50 88 L25 78 Z"/><path pathLength="1" d="M38 30 L63 30 L51 47 Q66 49 63 61 Q59 71 38 66"/></svg>CSS</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M15 15 L85 14 L86 85 L14 86 Z"/><path pathLength="1" d="M52 34 L52 62 Q52 71 44 71 Q37 71 35 64"/><path pathLength="1" d="M73 39 Q61 31 60 42 Q60 50 70 54 Q79 58 71 68 Q63 73 56 66"/></svg>JavaScript</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M13 13 L87 12 L88 87 L12 88 Z"/><path pathLength="1" d="M28 40 L58 40 M43 40 L43 72"/><path pathLength="1" d="M80 46 Q71 38 63 46 Q60 54 70 58 Q80 62 75 70 Q69 76 62 70"/></svg>TypeScript</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse pathLength="1" cx="50" cy="50" rx="42" ry="16"/><ellipse pathLength="1" cx="50" cy="50" rx="42" ry="16" transform="rotate(60 50 50)"/><ellipse pathLength="1" cx="50" cy="50" rx="42" ry="16" transform="rotate(120 50 50)"/><circle cx="50" cy="50" r="4.5"/></svg>React</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><g transform="scale(4.1667)"><path pathLength="1" style="stroke-width:1.1" d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></g></svg>Tailwind CSS</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 8 L88 29 L88 71 L50 92 L12 71 L12 29 Z"/><path pathLength="1" d="M37 66 L37 36 L63 64 L63 36"/></svg>Node.js</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M20 24 C20 12 80 12 80 24 L80 73 C80 85 20 85 20 73 Z"/><path pathLength="1" d="M20 24 C20 36 80 36 80 24 M20 48 C20 60 80 60 80 48"/></svg>Databases &amp; backend</li></ul><ul class="marquee-set" aria-hidden="true"><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M19 12 L81 12 L75 78 L50 88 L25 78 Z"/><path pathLength="1" d="M64 30 L37 30 L39 47 L60 47 L58 65 L50 68 L42 65"/></svg>HTML</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M19 12 L81 12 L75 78 L50 88 L25 78 Z"/><path pathLength="1" d="M38 30 L63 30 L51 47 Q66 49 63 61 Q59 71 38 66"/></svg>CSS</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M15 15 L85 14 L86 85 L14 86 Z"/><path pathLength="1" d="M52 34 L52 62 Q52 71 44 71 Q37 71 35 64"/><path pathLength="1" d="M73 39 Q61 31 60 42 Q60 50 70 54 Q79 58 71 68 Q63 73 56 66"/></svg>JavaScript</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M13 13 L87 12 L88 87 L12 88 Z"/><path pathLength="1" d="M28 40 L58 40 M43 40 L43 72"/><path pathLength="1" d="M80 46 Q71 38 63 46 Q60 54 70 58 Q80 62 75 70 Q69 76 62 70"/></svg>TypeScript</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><ellipse pathLength="1" cx="50" cy="50" rx="42" ry="16"/><ellipse pathLength="1" cx="50" cy="50" rx="42" ry="16" transform="rotate(60 50 50)"/><ellipse pathLength="1" cx="50" cy="50" rx="42" ry="16" transform="rotate(120 50 50)"/><circle cx="50" cy="50" r="4.5"/></svg>React</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><g transform="scale(4.1667)"><path pathLength="1" style="stroke-width:1.1" d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></g></svg>Tailwind CSS</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 8 L88 29 L88 71 L50 92 L12 71 L12 29 Z"/><path pathLength="1" d="M37 66 L37 36 L63 64 L63 36"/></svg>Node.js</li><li class="tech-card"><svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M20 24 C20 12 80 12 80 24 L80 73 C80 85 20 85 20 73 Z"/><path pathLength="1" d="M20 24 C20 36 80 36 80 24 M20 48 C20 60 80 60 80 48"/></svg>Databases &amp; backend</li></ul></div></div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Why Choose Me Section -->
-    <section class="py-20 bg-deep-blue/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    Why Choose <span class="text-gradient">Me</span>
-                </h2>
-                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                    I deliver websites that not only look amazing but also drive real business results
-                </p>
+        <section id="work">
+            <div class="wrap">
+                <div class="section-head reveal"><h2 class="h2">Selected projects</h2><p>A few things I’ve built.</p></div>
+                <!-- Featured projects: copy your best three from projects.html here. -->
+                <div class="stack">
+                <article class="project project--wide reveal" style="--i:0">
+                    <a class="project-media" href="#" aria-label="Visit Project name"><img src="Images/project-placeholder.svg" alt="Screenshot of Project name" width="800" height="500" loading="lazy"></a>
+                    <div class="project-body">
+                        <p class="status status--completed">Completed</p>
+                        <h3>Project name</h3>
+                        <p class="project-desc">One or two sentences on what this project is and the problem it solves.</p>
+                        <ul class="tags"><li>Tech 1</li><li>Tech 2</li><li>Tech 3</li></ul>
+                        <a class="link-arrow" href="#">Visit Project</a>
+                    </div>
+                </article>
+                <article class="project project--wide reveal" style="--i:1">
+                    <a class="project-media" href="#" aria-label="Visit Project name"><img src="Images/project-placeholder.svg" alt="Screenshot of Project name" width="800" height="500" loading="lazy"></a>
+                    <div class="project-body">
+                        <p class="status status--progress">In Progress</p>
+                        <h3>Project name</h3>
+                        <p class="project-desc">One or two sentences on what this project is and the problem it solves.</p>
+                        <ul class="tags"><li>Tech 1</li><li>Tech 2</li><li>Tech 3</li></ul>
+                        <a class="link-arrow" href="#">Visit Project</a>
+                    </div>
+                </article>
+                <article class="project project--wide reveal" style="--i:2">
+                    <a class="project-media" href="#" aria-label="Visit Project name"><img src="Images/project-placeholder.svg" alt="Screenshot of Project name" width="800" height="500" loading="lazy"></a>
+                    <div class="project-body">
+                        <p class="status status--concept">Concept</p>
+                        <h3>Project name</h3>
+                        <p class="project-desc">One or two sentences on what this project is and the problem it solves.</p>
+                        <ul class="tags"><li>Tech 1</li><li>Tech 2</li><li>Tech 3</li></ul>
+                        <a class="link-arrow" href="#">Visit Project</a>
+                    </div>
+                </article>
+                </div>
+                <p class="more reveal"><a class="btn btn--ghost" href="projects.html">All projects <span aria-hidden="true">↗</span></a></p>
             </div>
+        </section>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-                <div class="text-center glass p-6 rounded-xl">
-                    <div class="bg-orange/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <svg class="w-8 h-8 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/>
-                        </svg>
+        <section id="websetly">
+            <div class="wrap">
+                <div class="panel reveal">
+                    <div>
+                        <span class="pill">Beyond development</span>
+                        <h2 class="h2">Websetly</h2>
+                        <p>A website design, development and optimization agency I founded in 2023. <strong>Websetly</strong> helps businesses build, improve and maintain their online presence through development, redesign, performance optimization and SEO.</p>
                     </div>
-                    <h3 class="text-lg font-semibold mb-2">Fast Delivery</h3>
-                    <p class="text-gray-300 text-sm">Quality websites delivered on time, every time</p>
-                </div>
-
-                <div class="text-center glass p-6 rounded-xl">
-                    <div class="bg-orange/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <svg class="w-8 h-8 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M17 2H7c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM7 4h10v12H7V4zm5 15c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">Mobile-First</h3>
-                    <p class="text-gray-300 text-sm">Perfect on every device and screen size</p>
-                </div>
-
-                <div class="text-center glass p-6 rounded-xl">
-                    <div class="bg-orange/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <svg class="w-8 h-8 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">SEO Optimized</h3>
-                    <p class="text-gray-300 text-sm">Built to rank well on Google searches</p>
-                </div>
-
-                <div class="text-center glass p-6 rounded-xl">
-                    <div class="bg-orange/20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <svg class="w-8 h-8 text-orange" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 1c-4.97 0-9 4.03-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2c0-3.87 3.13-7 7-7s7 3.13 7 7v2h-4v8h3c1.66 0 3-1.34 3-3v-7c0-4.97-4.03-9-9-9z"/>
-                        </svg>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">Ongoing Support</h3>
-                    <p class="text-gray-300 text-sm">I'm here even after your website goes live</p>
+                    <a class="btn btn--ghost" href="https://websetly.com" target="_blank" rel="noopener">Visit Websetly <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
+        </section>
 
-            
-        </div>
-    </section>
-
-    <!-- Featured Portfolio Section -->
-    <section class="py-20 bg-deep-blue/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    Recent <span class="text-gradient">Work</span>
-                </h2>
-                <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                    See how we've helped businesses like yours get online and grow
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-                <!-- TechFlow SaaS -->
-                <div class="project-card glass rounded-xl overflow-hidden" data-category="web ecommerce">
-                    <div class="relative group">
-                        <div class="aspect-video overflow-hidden">
-                            <img src="Images/techflow-saas.jpg" alt="ShopFlow E-commerce Project" class="w-full h-full object-cover">
-                        </div>
-                        <div class="project-overlay absolute inset-0 flex items-center justify-center">
-                            <div class="text-center">
-                                <div class="flex space-x-4 mb-4">
-                                    <a href="#" target="_blank" class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition duration-300">
-                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-                                        </svg>
-                                    </a>
-                                    <a href="#" target="_blank" class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition duration-300">
-                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                        </svg>
-                                    </a>
-                                </div>
-                                <p class="text-white font-medium">View Project</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-xl font-bold">TechFlow SaaS</h3>
-                            <div class="flex space-x-2">
-                                
-                            </div>
-                        </div>
-                        <p class="text-gray-300 mb-4">Modern SaaS platform with clean design, user dashboard, and subscription management features.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">HTML5</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">Tailwind CSS</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">JavaScript</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">CSS3</span>
-                        </div>
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-400 text-sm">2024</span>
-                            <div class="flex space-x-3">
-                                <a href="#" target="_blank" class="text-gray-400 hover:text-orange transition-colors">
-                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-                                    </svg>
-                                </a>
-                                <a href="#" target="_blank" class="text-gray-400 hover:text-orange transition-colors">
-                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Mashinc Real Estate -->
-                <div class="project-card glass rounded-xl overflow-hidden" data-category="web mobile">
-                    <div class="relative group">
-                        <div class="aspect-video overflow-hidden">
-                            <img src="Images/lumiere-resturant.jpg" alt="Savory Delights Restaurant Website" class="w-full h-full object-cover">
-                        </div>
-                        <div class="project-overlay absolute inset-0 flex items-center justify-center">
-                            <div class="text-center">
-                                <div class="flex space-x-4 mb-4">
-                                    <a href="#" target="_blank" class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition duration-300">
-                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-                                        </svg>
-                                    </a>
-                                    <a href="#" target="_blank" class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition duration-300">
-                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                        </svg>
-                                    </a>
-                                </div>
-                                <p class="text-white font-medium">View Project</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-xl font-bold">Lumiere Restaurant</h3>
-                            
-                        </div>
-                        <p class="text-gray-300 mb-4">Elegant restaurant website with sophisticated design, menu showcase, and online reservation system.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">HTML5</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">Tailwind CSS</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">JavaScript</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">CSS3</span>
-                        </div>
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-400 text-sm">2024</span>
-                            <div class="flex space-x-3">
-                                <a href="#" target="_blank" class="text-gray-400 hover:text-orange transition-colors">
-                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-                                    </svg>
-                                </a>
-                                <a href="#" target="_blank" class="text-gray-400 hover:text-orange transition-colors">
-                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Lumiere Restaurant -->
-                <div class="project-card glass rounded-xl overflow-hidden" data-category="web ui">
-                    <div class="relative group">
-                        <div class="aspect-video overflow-hidden">
-                            <img src="Images/mashinc-realestate.jpg" alt="TaskFlow Pro Project" class="w-full h-full object-cover">
-                        </div>
-                        <div class="project-overlay absolute inset-0 flex items-center justify-center">
-                            <div class="text-center">
-                                <div class="flex space-x-4 mb-4">
-                                    <a href="#" target="_blank" class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition duration-300">
-                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-                                        </svg>
-                                    </a>
-                                    <a href="#" target="_blank" class="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition duration-300">
-                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                        </svg>
-                                    </a>
-                                </div>
-                                <p class="text-white font-medium">View Project</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-xl font-bold">Mashinc Real Estate</h3>
-                            
-                        </div>
-                        <p class="text-gray-300 mb-4">Professional real estate website with property listings, search functionality, and agent profiles.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">HTML5</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">CSS3</span>
-                            <span class="bg-orange/20 text-orange px-3 py-1 rounded-full text-sm">JavaScript</span>
-                        </div>
-                        <div class="flex justify-between items-center">
-                            <span class="text-gray-400 text-sm">2024</span>
-                            <div class="flex space-x-3">
-                                <a href="#" target="_blank" class="text-gray-400 hover:text-orange transition-colors">
-                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/>
-                                    </svg>
-                                </a>
-                                <a href="#" target="_blank" class="text-gray-400 hover:text-orange transition-colors">
-                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.30.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
+        <section id="cta">
+            <div class="wrap">
+                <div class="cta-box reveal">
+                    <h2 class="h2">Have something in mind?</h2>
+                    <p class="lead">Tell me about it. I’d like to hear it.</p>
+                    <a class="btn" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+                    <p class="cta-alt"><a href="mailto:awomoyitunmise@gmail.com">awomoyitunmise@gmail.com</a><a href="https://wa.me/2347044121358" target="_blank" rel="noopener">WhatsApp</a></p>
                 </div>
             </div>
-
-            
-        </div>
-    </section>
-
-    <!-- Call to Action Section -->
-    <section>
-        <div class="text-center mb-16">
-                <div class="bg-gradient-to-r from-orange/10 to-orange/5 rounded-2xl p-12 max-w-4xl mx-auto">
-                    <h3 class="text-2xl md:text-3xl font-bold mb-4">
-                        Ready to Get Your <span class="text-gradient">Dream Website?</span>
-                    </h3>
-                    <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
-                        Let's turn your ideas into a stunning website that attracts customers and grows your business. 
-                        From concept to launch, I'll be with you every step of the way.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="contact.html" class="bg-orange hover:bg-orange/80 text-white px-8 py-4 rounded-lg font-semibold transition duration-300 transform hover:scale-105 shadow-lg inline-flex items-center justify-center">
-                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2L13.09 8.26L18 7L15.5 12.5L22 12L15.5 15.5L18 21L13.09 19.74L12 26L10.91 19.74L6 21L8.5 15.5L2 16L8.5 12.5L6 7L10.91 8.26L12 2Z"/>
-                            </svg>
-                            Start Your Project Today
-                        </a>
-                        <a href="portfolio.html" class="glass text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/10 transition duration-300 inline-flex items-center justify-center">
-                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
-                            </svg>
-                            View My Work
-                        </a>
-                    </div>
-                </div>
-            </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-deep-blue border-t border-gray-800 py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="text-center md:text-left mb-4 md:mb-0">
-                    <p class="text-gray-300">© 2025 Oluwatunmise Awomoyi. All rights reserved.</p>
-                    <p class="text-gray-400 text-sm mt-1">Built with passion and attention to detail.</p>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="https://github.com/dev-tunmise" class="text-gray-400 hover:text-orange transition duration-300" target="_blank">
-                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                        </svg>
-                    </a>
-                    <a href="https://x.com/devtunmise" class="text-gray-400 hover:text-orange transition duration-300" target="_blank">
-                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap foot">
+            <p>© 2026 Oluwatunmise Awomoyi</p>
+            <p class="foot-icons"><a class="icon-btn" href="https://github.com/dev-tunmise" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><a class="icon-btn" href="https://x.com/devtunmise" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a><a class="icon-btn" href="https://wa.me/2347044121358" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a class="icon-btn" href="mailto:awomoyitunmise@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a class="icon-btn" href="Tunmise-Awomoyi-CV.pdf" download aria-label="Download CV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></a></p>
         </div>
     </footer>
-
-    <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/+2347044121358" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-        </svg>
-    </a>
-
-    <!-- JavaScript -->
-    <script src="script.min.js"></script>
+    <script src="site.js"></script>
+    <script src="smooth-scroll.js"></script>
+    <script src="doodles.js"></script>
 </body>
 </html>
