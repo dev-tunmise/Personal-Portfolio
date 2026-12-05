@@ -1,0 +1,124 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { SITE } from '../config';
+---
+<Base page="contact" current="/contact" title="Contact – Tunmise Awomoyi" description="Get in touch with Tunmise Awomoyi about a project, a collaboration or a role.">
+        <PageHead label="Contact" title="Let’s talk." sub="Tell me what you’re working on, or just say hello." />
+
+        <section>
+            <div class="wrap">
+                <div id="form-wrap">
+                    <form id="contact-form" class="form-card" data-endpoint={SITE.formspree} novalidate>
+                        <input type="hidden" name="_subject" value="New message from portfolio">
+                        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" autocomplete="name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="method">What’s the best way to reach you?</label>
+                            <select id="method" name="preferred_contact" required>
+                                <option value="" selected disabled>Choose one</option>
+                                <option value="Email">Email</option>
+                                <option value="WhatsApp">WhatsApp</option>
+                                <option value="Phone call">Phone call</option>
+                            </select>
+                        </div>
+
+                        <div class="field" id="field-Email" hidden>
+                            <label for="email">Your email address</label>
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" disabled>
+                        </div>
+                        <div class="field" id="field-WhatsApp" hidden>
+                            <label for="whatsapp">Your WhatsApp number</label>
+                            <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+234 800 000 0000" disabled>
+                            <p class="hint">Include your country code.</p>
+                        </div>
+                        <div class="field" id="field-Phone call" hidden>
+                            <label for="phone">Your phone number</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+234 800 000 0000" disabled>
+                            <p class="hint">Include your country code.</p>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+
+                        <p class="form-error" id="form-error" role="alert" hidden></p>
+                        <button class="btn" type="submit" id="submit-btn">Send message</button>
+                    </form>
+                </div>
+
+                <div class="form-success" id="form-success" role="status" hidden>
+                    <h2 class="h2">Message sent.</h2>
+                    <p>Thank you. I’ll get back to you using the method you chose.</p>
+                    <a class="btn btn--ghost" href="/">Back to home</a>
+                </div>
+
+                <div class="direct">
+                    <p>Prefer not to use the form?</p>
+                    <div class="direct-links">
+                        <a class="link-arrow" href={`mailto:${SITE.email}`}>{SITE.email}</a>
+                        <a class="link-arrow" href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+</Base>
+
+<script>
+    (function () {
+        var form = document.getElementById('contact-form');
+        var method = document.getElementById('method');
+        var errorBox = document.getElementById('form-error');
+        var btn = document.getElementById('submit-btn');
+        var groups = ['Email', 'WhatsApp', 'Phone call'];
+
+        // Show only the input that matches the chosen contact method
+        method.addEventListener('change', function () {
+            groups.forEach(function (g) {
+                var wrap = document.getElementById('field-' + g);
+                var input = wrap.querySelector('input');
+                var active = g === method.value;
+                wrap.hidden = !active;
+                input.disabled = !active;
+                input.required = active;
+            });
+        });
+
+        function showError(msg) { errorBox.textContent = msg; errorBox.hidden = false; }
+
+        form.addEventListener('submit', async function (e) {
+            e.preventDefault();
+            errorBox.hidden = true;
+            if (!form.checkValidity()) { form.reportValidity(); return; }
+
+            var original = btn.textContent;
+            btn.textContent = 'Sending…';
+            btn.disabled = true;
+            try {
+                var res = await fetch(form.dataset.endpoint, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (res.ok) {
+                    document.getElementById('form-wrap').hidden = true;
+                    var ok = document.getElementById('form-success');
+                    ok.hidden = false;
+                    ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                } else {
+                    showError('Something went wrong sending your message. Please try again, or use the email or WhatsApp link below.');
+                }
+            } catch (err) {
+                showError('Could not send your message. Check your connection and try again, or use the email or WhatsApp link below.');
+            }
+            btn.textContent = original;
+            btn.disabled = false;
+        });
+    })();
+    </script>

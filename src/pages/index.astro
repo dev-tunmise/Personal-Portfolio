@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionHead from '../components/SectionHead.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import TechMarquee from '../components/TechMarquee.astro';
+import { SITE } from '../config';
+import { projects } from '../data/projects';
+
+const featured = projects.filter((p) => p.featured).slice(0, 3);
+---
+<Base page="home" current="/"> 
+  <section class="hero">
+    <div class="wrap">
+      <img class="avatar" src=/Images/founder-profile.jpg alt={`Portrait of ${SITE.name}`} width="96" height="96" />
+      <h1 class="display">{SITE.name}</h1>
+      <p class="hero-lead"><strong>{SITE.role}.</strong> Turning ideas into websites and useful digital experiences.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/projects">View projects <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghost" href="/contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="about-photo reveal reveal-left">
+        <img src={SITE.photo} alt={SITE.name} width="800" height="1000" loading="lazy" />
+      </div>
+      <div class="reveal reveal-right">
+        <h2 class="h2">A bit about me</h2>
+        <div class="about-body">
+          <p>I’m <strong>{SITE.fullName}</strong>, but I go by Tunmise. I’m studying Software Engineering at Caleb University.</p>
+          <p>I started learning web development in 2023. Since then I’ve built websites, explored different parts of software development and kept working on new projects.</p>
+          <p>I care about building software that’s actually useful. Next on my list: web apps, mobile apps and fintech products.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="stack">
+    <div class="wrap">
+      <SectionHead title="Technologies I’ve worked with" />
+      <TechMarquee />
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <SectionHead title="Selected projects" sub="A few things I’ve built." />
+      <div class="stack">
+        {featured.map((project, i) => <ProjectCard project={project} index={i} wide />)}
+      </div>
+      <p class="more reveal"><a class="btn btn--ghost" href="/projects">All projects <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <h2 class="h2">Have something in mind?</h2>
+        <p class="lead">Tell me about it. I’d like to hear it.</p>
+        <a class="btn" href="/contact">Get in touch <span aria-hidden="true">↗</span></a>
+        <p class="cta-alt">
+          <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+          <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener">WhatsApp</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</Base>

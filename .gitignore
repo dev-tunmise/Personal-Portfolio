@@ -1,23 +1,5 @@
-# Dependencies
 node_modules/
-package-lock.json
-
-# Build files
 dist/
-.DS_Store
-*.log
-npm-debug.log*
-
-# Editor files (keep .vscode for consistent development)
-.idea/
-
-# System files
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.temp
-
-# Environment files
+.astro/
 .env
-.env.local
+.DS_Store
