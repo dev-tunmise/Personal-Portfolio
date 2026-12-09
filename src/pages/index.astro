@@ -12,8 +12,7 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
   <section class="hero">
     <div class="wrap">
       <img class="avatar" src=/Images/founder-profile.jpg alt={`Portrait of ${SITE.name}`} width="96" height="96" />
-      <h1 class="display">{SITE.name}</h1>
-      <p class="hero-lead"><strong>{SITE.role}.</strong> Turning ideas into websites and useful digital experiences.</p>
+<h1 class="display">{SITE.name}<span class="h1-dot" aria-hidden="true"></span></h1>      <p class="hero-lead"><strong>{SITE.role}.</strong> I turn ideas into sites and web apps.</p>
       <div class="hero-actions">
         <a class="btn" href="/projects">View projects <span aria-hidden="true">↗</span></a>
         <a class="btn btn--ghost" href="/contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -69,3 +68,6 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
     </div>
   </section>
 </Base>
+<script>
+  import '../scripts/dot.js';
+</script>

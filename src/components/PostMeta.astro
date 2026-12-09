@@ -1,0 +1,9 @@
+---
+// Date + reading time line used on the blog list.
+import { formatDate } from '../utils/blog';
+const { date, minutes } = Astro.props;
+---
+<div class="meta-row">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>{formatDate(date)}</span>
+  <span class="read"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>{minutes} min read</span>
+</div>

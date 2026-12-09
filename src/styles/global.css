@@ -344,3 +344,23 @@ html.js-smooth { scroll-behavior: auto; }
   .foot { flex-direction: column; align-items: center; text-align: center; gap: 16px; }
   .foot-icons { justify-content: center; }
 }
+/* Hero: fills the first screen and centres its content */
+.hero { min-height: min(100svh, 780px); display: flex; align-items: center; padding: 96px 0 56px; }
+.hero h1.display { font-size: clamp(3rem, 7.6vw, 5.75rem); }
+
+/* Mobile adjustments */
+@media (max-width: 720px) {
+  .hero {
+    min-height: 83svh;
+    padding-top: 72px;
+    padding-bottom: 24px;
+  }
+}
+
+/* Dot animation (home page) */
+.brand::after { transition: opacity .6s; }
+.h1-dot { display: inline-block; width: .14em; height: .14em; margin-left: .06em; border-radius: 50%; background: var(--blue); }
+body[data-page="home"]:not(.dot-done) .brand::after,
+body[data-page="home"]:not(.dot-done) .h1-dot { opacity: 0; }
+.dot-ball { position: fixed; left: 0; top: 0; z-index: 70; pointer-events: none; will-change: transform; }
+.dot-ball-in { width: 100%; height: 100%; border-radius: 50%; background: var(--blue); transform-origin: 50% 100%; box-shadow: 0 0 10px rgba(47,107,255,.6); }
