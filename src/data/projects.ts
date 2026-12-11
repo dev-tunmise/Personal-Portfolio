@@ -16,7 +16,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: 'Church Website',
-    description: 'A website for a church that shares who they are and how to join them.',
+    description: 'A website that introduces the church, shares its activities and helps visitors connect.',
     tech: ['Tailwind', 'TypeScript'],
     status: 'completed',
     url: 'https://bnbm.vercel.app',
@@ -24,8 +24,8 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    name: 'Ecommerce store',
-    description: 'An online store for buying sneakers, clothing, and accessories.',
+    name: 'Motion Boys',
+    description: '	An e-commerce store for sneakers, clothing and accessories.',
     tech: ['Next.js', 'Tailwind', 'TypeScript'],
     status: 'progress',
     url: 'https://motionboys.vercel.app',
@@ -34,8 +34,8 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    name: 'Web Design Agency',
-    description: 'An online store for buying sneakers, clothing, and accessories.',
+    name: 'Websetly',
+    description: 'A web design agency offering website development, redesign and optimization.',
     tech: ['Astro', 'Css', 'TypeScript'],
     status: 'completed',
     url: 'https://websetly.pages.dev',

@@ -12,7 +12,7 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
   <section class="hero">
     <div class="wrap">
       <img class="avatar" src=/Images/founder-profile.jpg alt={`Portrait of ${SITE.name}`} width="96" height="96" />
-<h1 class="display">{SITE.name}<span class="h1-dot" aria-hidden="true"></span></h1>      <p class="hero-lead"><strong>{SITE.role}.</strong> I turn ideas into sites and web apps.</p>
+<h1 class="display">{SITE.name}<span class="h1-dot" aria-hidden="true"></span></h1>      <p class="hero-lead"><strong>{SITE.role}.</strong> I turn ideas into websites and web apps.</p>
       <div class="hero-actions">
         <a class="btn" href="/projects">View projects <span aria-hidden="true">↗</span></a>
         <a class="btn btn--ghost" href="/contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -22,7 +22,7 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
 
   <section id="about">
     <div class="wrap about">
-      <div class="about-photo reveal reveal-left">
+      <div class="about-photo">
         <img src={SITE.photo} alt={SITE.name} width="800" height="1000" loading="lazy" />
       </div>
       <div class="reveal reveal-right">
@@ -30,7 +30,7 @@ const featured = projects.filter((p) => p.featured).slice(0, 3);
         <div class="about-body">
           <p>I’m <strong>{SITE.fullName}</strong>, but I go by Tunmise. I’m studying Software Engineering at Caleb University.</p>
           <p>I started learning web development in 2023. Since then I’ve built websites, explored different parts of software development and kept working on new projects.</p>
-          <p>I care about building software that’s actually useful. Next on my list: web apps, mobile apps and fintech products.</p>
+          <p>I'm always curious about how things work and enjoy turning ideas into working products.</p>
         </div>
       </div>
     </div>
