@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { projects } from '../data/projects';
+---
+<Base page="projects" current="/projects" title="Projects – Tunmise Awomoyi" description="Websites and web applications built by Tunmise Awomoyi: completed work, projects in progress and concept builds.">
+  <PageHead label="Projects" title="Things I’ve built." sub="Finished work, experiments, concepts and whatever I’m building right now. Each one is labelled honestly." />
+  <section>
+    <div class="wrap">
+      <div class="project-grid">
+        {projects.map((project, i) => <ProjectCard project={project} index={i} />)}
+      </div>
+    </div>
+  </section>
+</Base>

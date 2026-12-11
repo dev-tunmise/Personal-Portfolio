@@ -1,0 +1,8 @@
+---
+const { label, title, sub } = Astro.props;
+---
+<div class="wrap page-head">
+  <span class="pill">{label}</span>
+  <h1 class="display">{title}</h1>
+  {sub && <p>{sub}</p>}
+</div>

@@ -1,0 +1,16 @@
+---
+import Icon from './Icon.astro';
+import { SITE } from '../config';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>© {year} {SITE.fullName}</p>
+    <p class="foot-icons">
+      <a class="icon-btn" href={SITE.github} target="_blank" rel="noopener" aria-label="GitHub"><Icon name="github" /></a>
+      <a class="icon-btn" href={SITE.x} target="_blank" rel="noopener" aria-label="X (Twitter)"><Icon name="x" /></a>
+      <a class="icon-btn" href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener" aria-label="WhatsApp"><Icon name="whatsapp" /></a>
+      <a class="icon-btn" href={`mailto:${SITE.email}`} aria-label="Email"><Icon name="mail" /></a>
+    </p>
+  </div>
+</footer>

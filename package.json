@@ -1,29 +1,14 @@
 {
-  "name": "personal-portfolio",
+  "name": "tunmise-portfolio",
+  "type": "module",
   "version": "1.0.0",
-  "description": "Personal Portfolio Website for Oluwatunmise Awomoyi - Hosted on Cloudflare Pages",
-  "main": "index.html",
+  "private": true,
   "scripts": {
-    "build-css": "tailwindcss -i ./src/input.css -o ./style.min.css --minify",
-    "build": "npm run build-css"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
   },
-  "keywords": [
-    "portfolio",
-    "web-developer",
-    "tailwindcss",
-    "cloudflare-pages"
-  ],
-  "author": "Oluwatunmise Awomoyi",
-  "license": "MIT",
-  "devDependencies": {
-    "tailwindcss": "^3.4.17"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/dev-tunmise/Personal-Portfolio.git"
-  },
-  "bugs": {
-    "url": "https://github.com/dev-tunmise/Personal-Portfolio/issues"
-  },
-  "homepage": "https://github.com/dev-tunmise/Personal-Portfolio#readme"
+  "dependencies": {
+    "astro": "^5.18.2"
+  }
 }

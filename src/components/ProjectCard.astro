@@ -1,0 +1,20 @@
+---
+import type { Project } from '../data/projects';
+interface Props { project: Project; index?: number; wide?: boolean }
+const { project, index = 0, wide = false } = Astro.props;
+const labels = { completed: 'Completed', progress: 'In Progress', concept: 'Concept' };
+const external = project.url.startsWith('http');
+const linkAttrs = external ? { target: '_blank', rel: 'noopener' } : {};
+---
+<article class:list={['project', { 'project--wide': wide }, 'reveal']} style={`--i:${index}`}>
+  <a class="project-media" href={project.url} aria-label={`Visit ${project.name}`} {...linkAttrs}>
+    <img src={project.image} alt={`Screenshot of ${project.name}`} width="800" height="500" loading="lazy" />
+  </a>
+  <div class="project-body">
+    <p class={`status status--${project.status}`}>{labels[project.status]}</p>
+    <h3>{project.name}</h3>
+    <p class="project-desc">{project.description}</p>
+    <ul class="tags">{project.tech.map((t) => <li>{t}</li>)}</ul>
+    <a class="link-arrow" href={project.url} {...linkAttrs}>Visit Project</a>
+  </div>
+</article>

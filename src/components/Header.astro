@@ -1,0 +1,21 @@
+---
+// The navbar. Written once, used on every page.
+import Icon from './Icon.astro';
+import { SITE, NAV } from '../config';
+const { current = '' } = Astro.props;
+---
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="/" aria-label={`${SITE.name}, home`}><span>Tunmise</span></a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      {NAV.map((link) => (
+        <a href={link.href} aria-current={current === link.href ? 'page' : undefined}>{link.label}</a>
+      ))}
+    </nav>
+    <div class="nav-icons">
+      <a class="icon-btn" href={SITE.github} target="_blank" rel="noopener" aria-label="GitHub"><Icon name="github" /></a>
+      <a class="icon-btn" href={SITE.x} target="_blank" rel="noopener" aria-label="X (Twitter)"><Icon name="x" /></a>
+      <button class="icon-btn nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><Icon name="menu" /></button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,19 @@
+---
+// Sideways-moving technologies strip. The list is shown twice so the loop has no gap.
+import { tech } from '../data/tech';
+import { techIcons } from '../data/techIcons';
+---
+<div class="marquee reveal" role="group" aria-label="Technologies I have worked with">
+  <div class="marquee-track">
+    {[0, 1].map((copy) => (
+      <ul class="marquee-set" aria-hidden={copy ? 'true' : undefined}>
+        {tech.map((t) => (
+          <li class="tech-card">
+            <svg class="tech-ico" viewBox="0 0 100 100" aria-hidden="true" set:html={techIcons[t.icon]} />
+            {t.name}
+          </li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</div>
