@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base page="notfound" noindex title="Page not found – Tunmise Awomoyi" description="This page doesn’t exist or has moved.">
+  <section class="notfound">
+    <div class="wrap">
+      <p class="nf-code" aria-hidden="true">404</p>
+      <h1 class="display">Page not found.</h1>
+      <p class="nf-text">The page you’re looking for doesn’t exist or has moved.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/">Back to home <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghost" href="/projects">View projects <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .notfound { min-height: 100svh; display: flex; align-items: center; text-align: center; padding: 120px 0 64px; }
+  .nf-code { font: 700 clamp(6rem, 24vw, 13rem)/1 var(--font-display); letter-spacing: -.04em; color: transparent; -webkit-text-stroke: 1.5px var(--blue); margin-bottom: 8px; }
+  .notfound h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+  .nf-text { color: var(--muted); font-size: 1.1rem; margin: 16px auto 32px; max-width: 40ch; }
+</style>

@@ -1,0 +1,84 @@
+---
+// All search and sharing tags in one place: canonical link, Open Graph, Twitter Card and Schema.org data.
+import { SITE } from '../config';
+
+interface Props {
+  title: string;
+  description: string;
+  page: string;
+  type?: 'website' | 'article';
+  published?: Date;
+  noindex?: boolean;
+}
+const { title, description, page, type = 'website', published, noindex = false } = Astro.props;
+
+const origin = new URL(Astro.site!).origin;
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '') || '/';
+const url = new URL(path, origin).href;
+const image = `${origin}/og-image.jpg`; // 1200 x 630 file in /public
+const imageAlt = `${SITE.name}, ${SITE.role}`;
+const handle = '@' + SITE.x.split('/').pop();
+
+const personId = `${origin}/#person`;
+const person = {
+  '@type': 'Person',
+  '@id': personId,
+  name: SITE.fullName,
+  alternateName: SITE.name,
+  url: `${origin}/`,
+  image,
+  jobTitle: SITE.role,
+  description: SITE.description,
+  sameAs: [SITE.github, SITE.x],
+  knowsAbout: ['Web development', 'E-commerce websites', 'JavaScript', 'TypeScript', 'React', 'Astro'],
+};
+
+let schema: Record<string, unknown> | null = null;
+if (page === 'home') {
+  schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebSite', '@id': `${origin}/#website`, url: `${origin}/`, name: SITE.name, description: SITE.description, inLanguage: 'en', publisher: { '@id': personId } },
+      person,
+      { '@type': 'Organization', '@id': `${SITE.websetly}/#organization`, name: 'Websetly', url: SITE.websetly, foundingDate: '2023', founder: { '@id': personId } },
+    ],
+  };
+} else if (type === 'article' && published) {
+  schema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: title.split(' – ')[0],
+    description,
+    image,
+    datePublished: published.toISOString(),
+    dateModified: published.toISOString(),
+    mainEntityOfPage: url,
+    author: { '@type': 'Person', name: SITE.fullName, url: `${origin}/` },
+    publisher: { '@type': 'Person', name: SITE.fullName, url: `${origin}/` },
+  };
+}
+const json = schema ? JSON.stringify(schema).replace(/</g, '\\u003c') : '';
+---
+<meta name="description" content={description} />
+{noindex ? <meta name="robots" content="noindex, nofollow" /> : <link rel="canonical" href={url} />}
+
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={url} />
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={imageAlt} />
+{type === 'article' && published && <meta property="article:published_time" content={published.toISOString()} />}
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content={handle} />
+<meta name="twitter:creator" content={handle} />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={imageAlt} />
+
+{json && <script type="application/ld+json" set:html={json} />}
