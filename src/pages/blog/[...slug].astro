@@ -16,7 +16,7 @@ const { title, description, date, category } = post.data;
 const minutes = readingTime(post.body ?? '');
 const photo = typeof SITE.photo === 'string' ? SITE.photo : SITE.photo.src;
 ---
-<Base page="post" current="/blog" title={`${title} – ${SITE.name}`} description={description}>
+<Base page="post" current="/blog" title={`${title} – ${SITE.name}`} description={description} type="article" published={date}>
   <div class="read-progress" aria-hidden="true"><span></span></div>
   <article>
     <header class="post-head">

@@ -42,4 +42,13 @@ export const projects: Project[] = [
     image: '/Images/websetly.png',
     featured: true,
   },
+  {
+    name: 'Mashinc Realty',
+    description: 'A real estate agency offering property listings, market insights, and agent connections.',
+    tech: ['HTML', 'Css', 'JavaScript'],
+    status: 'progress',
+    url: 'https://mashinc-1.pages.dev/',
+    image: '/Images/mashinc.png',
+    featured: true,
+  },
 ];
